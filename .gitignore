@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+*.tmp
+*.bak
+~$*
+
+# Excel 锁文件
+.~lock.*
+
+# IDE
+.vscode/
+.idea/
+
+# OpenCode 工作目录
+.opencode/scratch/
